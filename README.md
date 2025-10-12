@@ -37,24 +37,24 @@ Best F1 Score Achieved: 0.69
 Limitation Acknowledgment: The model's F1 score of 0.69, while respectable, indicates a limitation in predictive power due to the nature of the data. The strong correlation between high discount rates and delays (discovered in EDA) suggests that many delays are highly deterministic or governed by variables outside the provided dataset (e.g., promotional rush scheduling, carrier capacity, or external events). Further improvement would require incorporating operational/external features.
 
 **Project Structure**
-"""Logistics/
-├── data/
-│   └── E_com_Shipping.csv     #Raw Dataset
-├── Models/
-│   └── best_xgb_pipeline.pkl  # Trained ML pipeline (includes preprocessing)
-├── PowerBI_Dashboard/
-│   └── Shipping_Analysis.pbix
-├── src/                       # Reusable Python modules (clean, process, infer)
-│   ├── __init__.py          
-│   ├── data_loader.py
-│   ├── preprocessing.py
-│   └── inference.py
-├── app.py                     # FLASK API ENTRY POINT
-├── main.py                    # MODEL TRAINING SCRIPT
-├── request_logistics.py       # API DEMO/CLIENT SCRIPT (KEEP THIS!)
-├── requirements.txt
-├── README.md
-└── .gitignore"""
+   Logistics/
+    ├── data/
+    │   └── E_com_Shipping.csv             # Raw dataset
+    ├── Models/
+    │   └── best_xgb_pipeline.pkl          # Trained ML pipeline (includes preprocessing)
+    ├── PowerBI_Dashboard/
+    │   └── Shipping_Analysis.pbix         # Interactive Power BI Report
+    ├── src/                               # Reusable Python modules (clean, process, infer)
+    │   ├── __init__.py
+    │   ├── data_loader.py
+    │   ├── preprocessing.py
+    │   └── inference.py
+    ├── app.py                             # Flask API entry point (for prediction service)
+    ├── main.py                            # Script to train and save the final model
+    ├── request_logistics.py               # API DEMO/CLIENT SCRIPT (Used to test the running API)
+    ├── requirements.txt                   # All dependencies
+    ├── README.md
+    └── .gitignore
 **How to Run the Project Locally**
 Clone the repository:
 
@@ -83,4 +83,5 @@ The complete analytical findings, including the confusion matrix and feature imp
 Dashboard Location: The file PowerBI_Dashboard/Shipping_Analysis.pbix is included in this repository.
 
 How to View: Download Power BI Desktop and open the .pbix file directly to interact with the analysis and visualization of model performance
+
 
